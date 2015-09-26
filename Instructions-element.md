@@ -1,4 +1,5 @@
-The <Instructions> element represents an instruction that - when execute - actually executes a series of instructions that are all defined within this wrapping element. 
+# \<Instructions\> element
+The \<Instructions\> element represents an instruction that - when execute - actually executes a series of instructions that are all defined within this wrapping element. 
 
 As with each instruction it is possible to define a condition for this instruction, so that all instructions wrapped by this element are only executed if the specified condition is met.
 
