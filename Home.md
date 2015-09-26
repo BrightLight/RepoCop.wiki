@@ -4,10 +4,14 @@ RepoCop uses an XML configuration file. The structure is really simple. You defi
 
 ## Instructions
 Following is a list of the available instruction tags including a short description what they do. Follow the links to get detailed information about each instruction.
-* [Instructions] Combines several instructions which will all be executed
-* [FailInstruction] Fails the ongoing commit returning a specified error message
-* [CommandLineInstruction] Executes a command line instruction (used to call external tools)
-* [MailInstruction] Send an e-mail
+* [\<Instructions\>](https://github.com/BrightLight/RepoCop/wiki/Instructions-element)  
+  Combines several instructions which will all be executed
+* [FailInstruction]  
+  Fails the ongoing commit returning a specified error message
+* [CommandLineInstruction]  
+  Executes a command line instruction (used to call external tools)
+* [MailInstruction]  
+  Send an e-mail
 
 ### Replacements
 With almost every parameter of instructions you can use replacement tokens that provide access to context information. In particular RepoCop supports
