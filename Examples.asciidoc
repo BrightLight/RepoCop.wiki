@@ -1,16 +1,13 @@
-= Examples
 Here a some examples that show common purposes for RepoCop. They should hopefully make it pretty clear and easy to grab the whole concept.
 
-[source,xml]
-----
+```xml
 <!-- Enforce log messages with at least 10 characters -->
 <FailInstruction Message="Log messages require at least 10 characters.">
   <LogMessageCondition LogMessageRegExPattern=".{10}" Negate="True" />
 </FailInstruction>  
-----
+```
 
-[source,xml]
-----
+```xml
 <!-- Allow checkin of bmp and png files only with special tag [override ressource rule] in commit log -->
 <FailInstruction Message="To ensure that ressources of type *.bmp and *.png are not added by accident the tag [override ressource rule] must be included with the commit message.">
   <Conditions Type="And">
@@ -18,26 +15,22 @@ Here a some examples that show common purposes for RepoCop. They should hopefull
     <ChangedPathCondition ChangedPathRegExPattern=".*\.(png|bmp)" Action="Add" />
   </Conditions>
 </FailInstruction>
-----
-
-[source,xml]
-----
+```
+```xml
 <!-- Locked repo paths -->
 <FailInstruction Message="The path /branches/version_1.1 is locked and may no longer be modified.">
   <ChangedPathCondition ChangedPathRegExPattern=".*/branches/version_1\.1.*" />
 </FailInstruction>
-----
+```
 
-[source,xml]
-----
+```xml
 <!-- Send email reminder to user who modified "ImportantFile.txt" with further instructions -->
 <MailInstruction FromMailAddress="svn@mydomain.com" ToMailAddresses="#author#@mydomain.com" Subject="ImportantFile.txt has been changed" BodyTemplateFile="ImportantFileChangedMailBody.txt">
   <ChangedPathCondition ChangedPathRegExPattern=".*/trunk/ImportantFile.txt" />      
 </MailInstruction>
-----
+```
 
-[source,xml]
-----
+```xml
 <!-- Notify project leader about every change -->
 <MailInstruction FromMailAddress="#author#@mydomain.com" ToMailAddresses="projectleader@mydomain.com" Subject="Svn ##revision#" Body="#logmessage#"/>
-----
+```
