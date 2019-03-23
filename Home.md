@@ -6,11 +6,11 @@ RepoCop uses an XML configuration file. The structure is really simple. You defi
 Following is a list of the available instruction tags including a short description what they do. Follow the links to get detailed information about each instruction.
 * [`<Instructions>`](https://github.com/BrightLight/RepoCop/wiki/Instructions-element)  
   Combines several instructions which will all be executed
-* [`<FailInstruction>`]  
+* [`<FailInstruction>`](https://github.com/BrightLight/RepoCop/wiki/-FailInstruction--element)  
   Fails the ongoing commit returning a specified error message
-* [`<CommandLineInstruction>`]  
+* [`<CommandLineInstruction>`](https://github.com/BrightLight/RepoCop/wiki/-CommandLineInstruction--element)  
   Executes a command line instruction (used to call external tools)
-* [`<MailInstruction>`]
+* [`<MailInstruction>`](https://github.com/BrightLight/RepoCop/wiki/-MailInstruction--element)  
   Send an e-mail
 
 ### Replacements
@@ -56,4 +56,4 @@ Following is a list of the available condition tags including a short descriptio
 * [`<LogMessageCondition>`] Checks whether the commit message matches a specified regular expression
 
 ## Examples
-There is an [Examples] page that show some useful examples on how to use the RepoCop configuration.
+There is an [Examples](https://github.com/BrightLight/RepoCop/wiki/Examples) page that show some useful examples on how to use the RepoCop configuration.
