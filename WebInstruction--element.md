@@ -12,5 +12,5 @@ The `<WebInstruction>` element is used to perform an HTTP request. RepoCop uses 
 ## Example
 ```xml
   <!-- Notify project leader about every change -->
-  <WebInstruction ContentType="application/json" HttpMethod="POST" Url="https://myjenkins/generic-webhook-trigger/invoke" Content="{ revision = ##revision## }" />
+  <WebInstruction ContentType="application/json" HttpMethod="POST" Url="https://myjenkins/generic-webhook-trigger/invoke?token=MYTOKEN" Content="{ "rev": "#revision#", "paths": "#affectedpaths#" }" />
 ```
