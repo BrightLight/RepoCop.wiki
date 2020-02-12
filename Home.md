@@ -12,6 +12,8 @@ Following is a list of the available instruction tags including a short descript
   Executes a command line instruction (used to call external tools)
 * [`<MailInstruction>`](https://github.com/BrightLight/RepoCop/wiki/-MailInstruction--element)  
   Send an e-mail
+* [`<WebInstruction>`](https://github.com/BrightLight/RepoCop/wiki/-WebInstruction--element)  
+  Perform an HTTP request
 
 ### Replacements
 With almost every parameter of instructions you can use replacement tokens that provide access to context information. In particular RepoCop supports
