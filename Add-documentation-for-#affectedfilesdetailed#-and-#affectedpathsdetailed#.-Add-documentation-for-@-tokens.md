@@ -23,7 +23,18 @@ With almost every parameter of instructions you can use replacement tokens that 
 * `#prevrevision#`, `#nextrevision#` Some tools require that you specify not only a single revision but instead a revision range (e.g. ReviewBoard). So to reference commit #15 you need to state something like 14:15. For this purpose you can use the tokens `#prevrevision#` and `#nextrevision#` which will be replaced by the current revision number minus one or plus one, respectivley.
 * `#time#` will be replaced by the timestamp of the commit (date and time)
 * `#affectedfiles#` will be replaced with all files affected by the commit, each file in a separate line (`Environment.NewLine` is used as separator)
+* `#affectedfilesdetailed#` is similar to `#affectedfiles#`, but each item will consist of `path|action|NodeKind`, each file in a separate line (`Environment.NewLine` is used as separator)
 * `#affectedpaths#` will be replaced with all paths (thus, files *and* directories) affected by the commit, each path in a separate line (`Environment.NewLine` is used as separator)
+* `#affectedpathsdetailed#` is similar to `#affectedpaths#`, but each item will consist of `path|action|NodeKind`, each file in a separate line (`Environment.NewLine` is used as separator)
+
+In addition, there are some `@` tokens. The `@` indicates that the content of the token will not be passed directly in the command line. Instead, the content is written to a file (in the system temp folder) and the path and filename of that file are passed in the command line (with a leading "@" to indicate that this is a file reference).
+The filename is built using the name of the token and the revision number. Example: "affectedfilesdetailed-12345"
+
+* `#@affectedfiles#`: same as `#@affectedfiles#`, but content is written to a file
+* `#@affectedfilesdetailed#`: same as `#@affectedfilesdetailed#`, but content is written to a file
+* `#@affectedpaths#`: same as `#@affectedpaths#`, but content is written to a file
+* `#@affectedpathsdetailed#`: same as `#@affectedpathsdetailed#`, but content is written to a file
+
 You have the possibility to configure additional replacement tokens using the [`<ReplacementToken>`] tag.
 
 ##  Conditions
