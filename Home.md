@@ -1,3 +1,5 @@
+# Introduction
+
 RepoCop uses an XML configuration file. The structure is really simple. You define a set of instructions that are to be executed whenever someone performs a check-in to the repository. There are different instruction tags depending on the kind of task you want to execute. Usually a task should only be executed if some special conditions are met. These conditions can be defined within the instruction tag. Each command allows one condition but there exists also a composite condition which can be used to combine several conditions. By nesting conditions using this composite condition it's possible to define rather large, complicated checks. But normally only very simple conditions will be required.
 
 ## Instructions
