@@ -67,6 +67,8 @@ Following is a list of the available condition tags including a short descriptio
 * [`<AuthorCondition>`] Checks whether a commit is done by a specified author
 * [`<ChangedPathCondition>`] Checks whether the commit involved certain paths matching a specified regular expression
 * [`<LogMessageCondition>`] Checks whether the commit message matches a specified regular expression
+* [`<TimeWindowCondition>`](https://github.com/BrightLight/RepoCop/wiki/-TimeWindowCondition--element)  
+  A condition that checks if the current time is within a given time window.
 
 ## Examples
 There is an [Examples](https://github.com/BrightLight/RepoCop/wiki/Examples) page that show some useful examples on how to use the RepoCop configuration.
